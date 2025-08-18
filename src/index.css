@@ -41,3 +41,160 @@ ul,
 ol {
   padding-left: 1rem;
 }
+
+/* --- additional CSS  --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+form,
+label,
+main {
+  display: grid;
+  gap: 0.5rem;
+}
+
+#root {
+  width: 45ch;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.5rem 0;
+}
+
+header nav {
+  display: flex;
+  gap: 1ch;
+}
+
+a {
+  color: teal;
+}
+
+a:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+ul,
+ol {
+  padding-left: 1rem;
+}
+
+
+.subtitle {
+  color: #444;
+  margin-top: 0.25rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+}
+
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 0.75rem;
+  margin: 1rem 0 1.5rem;
+  background: #fff;
+}
+
+.list-section {
+  margin-top: 0.75rem;
+}
+
+.activities-list {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 0.5rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+
+.activity-item {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 0.75rem;
+  background: #fafafa;
+}
+
+.activity-name {
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.activity-desc {
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.activity-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+
+.form {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.field > span {
+  font-size: 0.85rem;
+  color: #333;
+}
+
+input[type="text"],
+textarea {
+  width: 100%;
+  padding: 0.5rem 0.6rem;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font: inherit;
+}
+
+input[type="text"]:focus,
+textarea:focus {
+  outline: none;
+  border-color: teal;
+  box-shadow: 0 0 0 2px rgba(0, 128, 128, 0.15);
+}
+
+
+.btn {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid teal;
+  background: teal;
+  color: white;
+  font: inherit;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.btn-danger {
+  border-color: #b00020;
+  background: #b00020;
+}
+
+
+.error {
+  margin-top: 0.5rem;
+  color: #b00020;
+  font-size: 0.9rem;
+}
